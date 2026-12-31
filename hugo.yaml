@@ -157,13 +157,13 @@ params:
     image: /images/kyle_headshot.jpg
     bottomImage:
       enable: true
-    # roundImage: true # Make hero image circular | default false
-    button:
-      enable: true
-      name: "Resume"
-      url: "https://rawcdn.githack.com/k-capehart/resume/357e682c2291c9ff67cdc59d985db9f317dc0ed3/kyle_capehart_resume.pdf"
-      download: false
-      newPage: true
+    roundImage: true # Make hero image circular | default false
+    # button:
+    #  enable: true
+    #  name: "Resume"
+    #  url: "https://rawcdn.githack.com/k-capehart/resume/357e682c2291c9ff67cdc59d985db9f317dc0ed3/kyle_capehart_resume.pdf"
+    #  download: false
+    #  newPage: true
     socialLinks:
       fontAwesomeIcons:
         - icon: fab fa-github
