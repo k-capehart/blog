@@ -49,19 +49,19 @@ It was a great year for reading. According to Goodreads I read 32 books. Most of
 
 **THE WORKS OF VERMIN - HIRON ENNES**
 
-<img src="img/works_of_vermin.jpg" style="max-width:30%;height:auto;" alt="Works of Vermin Cover">. 
+<img src="img/works_of_vermin.jpg" style="max-width:30%;height:auto;" alt="Works of Vermin Cover">
 
 This was my favorite book of the year. It was a finalist for the 2026 Ursula K. Le Guin Prize for Fiction. Without spoiling too much, this was a masterclass in worldbuilding and non-linear story telling. The city of Tiliard is strange and reminiscent of Miéville in the best possible ways. It weaves together themes of art and revolution and identity into a story I immediately recommended to everyone I know. The prose is on the denser side and adds to the surreal quality of the world filled with magic bugs and reality altering perfumes.
 
 **SUBLIMATION - ISABEL J. KIM**
 
-<img src="img/sublimation.jpg" style="max-width:30%;height:auto;" alt="Sublimation Cover">. 
+<img src="img/sublimation.jpg" style="max-width:30%;height:auto;" alt="Sublimation Cover">
 
 I’ve admired Kim’s short fiction since I first started writing my own. This is her debut novel. It’s experimental and weird and does interesting things with point of view. Much of the book is in second person, which I find hard to pull off in a longer piece, but which she executes flawlessly. The way she blends myth into the story was my favorite part. In this world, borders split you in two and this permeates all of culture, from The Odyssey to modern life.
 
 **AUDITION - PIP ADAM**
 
-<img src="img/audition.jpg" style="max-width:30%;height:auto;" alt="Audition Cover">. 
+<img src="img/audition.jpg" style="max-width:30%;height:auto;" alt="Audition Cover">
 
 Almost certainly the weirdest book I read this year. It was the winner of the 2026 Ursula K. Le Guin Prize for Fiction. The beginning of the book is entirely dialogue and I made sure to tell everyone who cared how weird it is. It’s only through the rambling conversations of three giants aboard a spacecraft that you begin to understand what’s going on. Then the story jumps back and forth through time, before ending even more strangely than it began. It’s about how small we feel in complex systems and how they continue to oppress and affect all aspects of society.
 
@@ -73,20 +73,20 @@ It was a huge year for movies. Rather than recap the big blockbusters, I’ll ju
 
 **ONE BATTLE AFTER ANOTHER**
 
-<img src="img/One_Battle_After_Another.jpg" style="max-width:30%;height:auto;" alt="One Battle After Another Poster">. 
+<img src="img/One_Battle_After_Another.jpg" style="max-width:30%;height:auto;" alt="One Battle After Another Poster">
 
 
 Incredible movie about resistance in modern times, as well as a look into parenthood. DiCaprio is amazing in it, but Sean Penn had the most memorable performance as a white supremacist hell bent on hiding his past. The movie begins when most others would end, which gives it a fascinating structure.
 
 **BUGONIA**
 
-<img src="img/bugonia.jpg" style="max-width:30%;height:auto;" alt="Bugonia Poster">. 
+<img src="img/bugonia.jpg" style="max-width:30%;height:auto;" alt="Bugonia Poster">
 
 Yorgos Lanthimos is a genius and despite the dark subject matter, it elicited a huge belly laugh from me at the end. It’s pure absurdity and always had me guessing what was real and what wasn’t. There’s a message here, but it’s hard to discern. Something about power and bending people’s perceptions of what is acceptable.
 
 **YOU CAN SEE EVERYTHING**
 
-<img src="img/you_can_see_everything.jpeg" style="max-width:30%;height:auto;" alt="You Can See Everything Poster">. 
+<img src="img/you_can_see_everything.jpeg" style="max-width:30%;height:auto;" alt="You Can See Everything Poster">
 
 I saw everything. Still processing this one. I left with more questions than I thought I could possibly have. I’ve been a fan of Nathan Fielder for years. This is a continuation of the character he’s been building in The Rehearsal, and I expect it to be a major plot point of Season 3 (if there is a Season 3). It makes you question what everyone says, from Holmes to Fielder himself.
 
