@@ -76,19 +76,19 @@ It was a huge year for movies. Rather than recap the big blockbusters, I’ll ju
 <img src="img/One_Battle_After_Another.jpg" style="max-width:30%;height:auto;" alt="One Battle After Another Poster">. 
 
 
-Incredible movie about resistance in modern times, as well as a look into parenthood. DiCaprio is incredible in it, but Benicio del Toro might have had my favorite performance.
+Incredible movie about resistance in modern times, as well as a look into parenthood. DiCaprio is amazing in it, but Sean Penn had the most memorable performance as a white supremacist hell bent on hiding his past. The movie begins when most others would end, which gives it a fascinating structure.
 
 **BUGONIA**
 
 <img src="img/bugonia.jpg" style="max-width:30%;height:auto;" alt="Bugonia Poster">. 
 
-Yorgos Lanthimos is a genius and despite the dark subject matter, it elicited a huge belly laugh from me at the end. I didn’t realize I needed a movie with bald Emma Stone until I had it. Absurd.
+Yorgos Lanthimos is a genius and despite the dark subject matter, it elicited a huge belly laugh from me at the end. It’s pure absurdity and always had me guessing what was real and what wasn’t. There’s a message here, but it’s hard to discern. Something about power and bending people’s perceptions of what is acceptable.
 
 **YOU CAN SEE EVERYTHING**
 
 <img src="img/you_can_see_everything.jpeg" style="max-width:30%;height:auto;" alt="You Can See Everything Poster">. 
 
-Yeah. I saw everything. Still processing this one. I left with more questions that I thought I could possibly have.
+I saw everything. Still processing this one. I left with more questions than I thought I could possibly have. I’ve been a fan of Nathan Fielder for years. This is a continuation of the character he’s been building in The Rehearsal, and I expect it to be a major plot point of Season 3 (if there is a Season 3). It makes you question what everyone says, from Holmes to Fielder himself.
 
 ## Another Year of Writing
 
