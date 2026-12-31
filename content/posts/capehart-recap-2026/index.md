@@ -1,7 +1,7 @@
 +++
 title = '2026 Capehart Re-Cap'
 date = 2026-12-29T13:28:52-05:00
-draft = true
+draft = false
 categories = ['writing']
 keywords = ['kyle capehart', 'author', 'book reviews', 'writing statistics']
 tags = []
